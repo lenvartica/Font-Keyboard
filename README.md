@@ -28,6 +28,15 @@ ALL FONTS KEYS is a production Android Input Method Editor (IME) keyboard and cr
   ./gradlew :app:testDebugUnitTest
   ```
 
+### GitHub Actions CI
+
+The workflow at `.github/workflows/android-build.yml` runs automatically on pushes and pull requests to `main`/`master`, on `v*` tags, and on manual dispatch. It runs unit/Robolectric tests, builds the Debug APK, and uploads it as the `all-fonts-keys-debug-apk` artifact.
+
+For signed release builds (APK + AAB) on `v*` tags or manual runs, add these repository secrets in **GitHub → Settings → Secrets and variables → Actions**:
+- `RELEASE_KEYSTORE_BASE64`: Base64-encoded upload keystore (`.jks`, key alias `upload`)
+- `STORE_PASSWORD`: Keystore password
+- `KEY_PASSWORD`: Key password
+
 ## Enabling the Keyboard on Android
 
 1. Install and launch **ALL FONTS KEYS**.
