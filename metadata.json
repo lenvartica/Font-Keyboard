@@ -1,0 +1,6 @@
+{
+  "name": "ALL FONTS KEYS",
+  "description": "Every Font. Every Symbol. Every Creation. Production Android IME keyboard, Unicode font collection, symbols library, and text-art studio by Decan Konnect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

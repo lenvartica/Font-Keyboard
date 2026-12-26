@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ALL FONTS KEYS</string>
+    <string name="ime_service_label">ALL FONTS KEYS Keyboard</string>
+    <string name="ime_subtype_en">English (QWERTY)</string>
+    <string name="ime_subtype_sw">Kiswahili (QWERTY)</string>
+    <string name="ime_subtype_fr">Français (AZERTY)</string>
+    <string name="ime_subtype_es">Español (QWERTY)</string>
+    <string name="ime_subtype_de">Deutsch (QWERTZ)</string>
+    <string name="ime_subtype_unicode">Unicode Studio</string>
+</resources>
